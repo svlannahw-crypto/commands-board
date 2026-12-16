@@ -51,7 +51,9 @@ metadata:
 
 ## Как открыть приложение
 
-Открой файл в браузере:
+Онлайн-версия (с любого устройства): https://svlannahw-crypto.github.io/commands-board/
+
+Локальная версия — открой файл в браузере:
 
 ```
 file:///%USERPROFILE%/.koda/skills/commands-board/index.html
