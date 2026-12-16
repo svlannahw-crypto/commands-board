@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Команд-борд — команды Windows из конспектов</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">⌨️</span>
+      <div>
+        <h1 id="appTitle">Команд-борд</h1>
+        <p id="appSubtitle" class="subtitle"></p>
+      </div>
+    </div>
+    <div class="search-wrap">
+      <input id="search" type="search" placeholder="Поиск команды… (нажмите / для фокуса)" autocomplete="off" spellcheck="false">
+      <span id="counter" class="counter"></span>
+    </div>
+    <button id="themeBtn" class="icon-btn" title="Переключить тему">🌙</button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <nav class="nav-block">
+        <h2>Категории</h2>
+        <ul id="catList" class="cat-list"></ul>
+      </nav>
+      <nav class="nav-block">
+        <h2>Модули</h2>
+        <div id="moduleList" class="chip-list"></div>
+      </nav>
+      <nav class="nav-block">
+        <h2>Оболочка</h2>
+        <div id="shellList" class="chip-list"></div>
+      </nav>
+      <nav class="nav-block">
+        <label class="switch-row">
+          <input type="checkbox" id="favOnly">
+          <span>Только избранное</span>
+        </label>
+        <label class="switch-row">
+          <input type="checkbox" id="hideChat">
+          <span>Скрыть «чат и настройки»</span>
+        </label>
+      </nav>
+      <p class="meta-note" id="metaNote"></p>
+    </aside>
+
+    <main class="content">
+      <section class="recipes" id="recipesSection">
+        <h2 class="section-title">Рецепты <span class="hint">последовательности команд</span></h2>
+        <div id="recipeList" class="recipe-list"></div>
+      </section>
+      <section class="commands">
+        <h2 class="section-title">Команды <span class="hint" id="cmdHint"></span></h2>
+        <div id="cmdList" class="cmd-list"></div>
+        <p id="emptyState" class="empty" hidden>Ничего не найдено. Измените запрос или сбросьте фильтры.</p>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="commands.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
